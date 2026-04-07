@@ -21,7 +21,7 @@ const Footer = () => {
     {
       name: "واتساب",
       icon: <FaWhatsapp />,
-      url: "https://wa.me/201025256954",
+      url: "https://wa.me/201064549200",
       color: "hover:bg-green-600",
     },
   ];
@@ -67,13 +67,13 @@ const Footer = () => {
               <div className="flex items-center gap-3 text-gray-300 hover:text-white transition-colors">
                 <FaPhone className="text-[#FCA31D] text-sm" />
                 <span className="text-sm" dir="ltr">
-                  +20 106 002 7648
+                  +20 106 454 9200
                 </span>
               </div>
               <div className="flex items-center gap-3 text-gray-300 hover:text-white transition-colors">
                 <FaMapMarkerAlt className="text-[#FCA31D] text-sm" />
                 <span className="text-sm">
-                  الفيوم الحواتم - امام موقف بني سويف
+                  المسلة - شارع جمال عبدالناصر - بجوار ماركت عماد
                 </span>
               </div>
             </div>
