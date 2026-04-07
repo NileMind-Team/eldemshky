@@ -81,7 +81,7 @@ const BranchForm = ({
           </h3>
           <button
             onClick={onCancel}
-            className="text-gray-500 dark:text-gray-400 hover:text-[#E41E26] transition-colors duration-200 flex-shrink-0 ml-2"
+            className="text-gray-500 dark:text-gray-400 hover:text-[#FCA31D] transition-colors duration-200 flex-shrink-0 ml-2"
           >
             <FaTimes size={16} className="sm:size-5" />
           </button>
@@ -93,14 +93,14 @@ const BranchForm = ({
               اسم الفرع *
             </label>
             <div className="relative group">
-              <FaBuilding className="absolute right-3 top-1/2 transform -translate-y-1/2 text-[#E41E26] text-sm transition-all duration-300 group-focus-within:scale-110" />
+              <FaBuilding className="absolute right-3 top-1/2 transform -translate-y-1/2 text-[#FCA31D] text-sm transition-all duration-300 group-focus-within:scale-110" />
               <input
                 type="text"
                 name="name"
                 value={formData.name}
                 onChange={handleInputChange}
                 required
-                className="w-full border-2 border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-600 text-black dark:text-white rounded-lg sm:rounded-xl pr-9 pl-3 py-2.5 sm:py-3 outline-none focus:ring-2 focus:ring-[#E41E26] focus:border-[#E41E26] transition-all duration-200 text-sm sm:text-base"
+                className="w-full border-2 border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-600 text-black dark:text-white rounded-lg sm:rounded-xl pr-9 pl-3 py-2.5 sm:py-3 outline-none focus:ring-2 focus:ring-[#FCA31D] focus:border-[#FCA31D] transition-all duration-200 text-sm sm:text-base"
                 placeholder="اسم الفرع"
               />
             </div>
@@ -111,14 +111,14 @@ const BranchForm = ({
               البريد الإلكتروني *
             </label>
             <div className="relative group">
-              <FaEnvelope className="absolute right-3 top-1/2 transform -translate-y-1/2 text-[#E41E26] text-sm transition-all duration-300 group-focus-within:scale-110" />
+              <FaEnvelope className="absolute right-3 top-1/2 transform -translate-y-1/2 text-[#FCA31D] text-sm transition-all duration-300 group-focus-within:scale-110" />
               <input
                 type="email"
                 name="email"
                 value={formData.email}
                 onChange={handleInputChange}
                 required
-                className="w-full border-2 border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-600 text-black dark:text-white rounded-lg sm:rounded-xl pr-9 pl-3 py-2.5 sm:py-3 outline-none focus:ring-2 focus:ring-[#E41E26] focus:border-[#E41E26] transition-all duration-200 text-sm sm:text-base"
+                className="w-full border-2 border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-600 text-black dark:text-white rounded-lg sm:rounded-xl pr-9 pl-3 py-2.5 sm:py-3 outline-none focus:ring-2 focus:ring-[#FCA31D] focus:border-[#FCA31D] transition-all duration-200 text-sm sm:text-base"
                 placeholder="البريد الإلكتروني"
               />
             </div>
@@ -129,14 +129,14 @@ const BranchForm = ({
               العنوان *
             </label>
             <div className="relative group">
-              <FaMapMarkerAlt className="absolute right-3 top-1/2 transform -translate-y-1/2 text-[#E41E26] text-sm transition-all duration-300 group-focus-within:scale-110" />
+              <FaMapMarkerAlt className="absolute right-3 top-1/2 transform -translate-y-1/2 text-[#FCA31D] text-sm transition-all duration-300 group-focus-within:scale-110" />
               <input
                 type="text"
                 name="address"
                 value={formData.address}
                 onChange={handleInputChange}
                 required
-                className="w-full border-2 border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-600 text-black dark:text-white rounded-lg sm:rounded-xl pr-9 pl-3 py-2.5 sm:py-3 outline-none focus:ring-2 focus:ring-[#E41E26] focus:border-[#E41E26] transition-all duration-200 text-sm sm:text-base"
+                className="w-full border-2 border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-600 text-black dark:text-white rounded-lg sm:rounded-xl pr-9 pl-3 py-2.5 sm:py-3 outline-none focus:ring-2 focus:ring-[#FCA31D] focus:border-[#FCA31D] transition-all duration-200 text-sm sm:text-base"
                 placeholder="العنوان الكامل"
               />
             </div>
@@ -147,13 +147,13 @@ const BranchForm = ({
               رابط الموقع
             </label>
             <div className="relative group">
-              <FaGlobe className="absolute right-3 top-1/2 transform -translate-y-1/2 text-[#E41E26] text-sm transition-all duration-300 group-focus-within:scale-110" />
+              <FaGlobe className="absolute right-3 top-1/2 transform -translate-y-1/2 text-[#FCA31D] text-sm transition-all duration-300 group-focus-within:scale-110" />
               <input
                 type="url"
                 name="locationUrl"
                 value={formData.locationUrl}
                 onChange={handleInputChange}
-                className="w-full border-2 border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-600 text-black dark:text-white rounded-lg sm:rounded-xl pr-9 pl-3 py-2.5 sm:py-3 outline-none focus:ring-2 focus:ring-[#E41E26] focus:border-[#E41E26] transition-all duration-200 text-sm sm:text-base"
+                className="w-full border-2 border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-600 text-black dark:text-white rounded-lg sm:rounded-xl pr-9 pl-3 py-2.5 sm:py-3 outline-none focus:ring-2 focus:ring-[#FCA31D] focus:border-[#FCA31D] transition-all duration-200 text-sm sm:text-base"
                 placeholder="رابط خرائط جوجل (اختياري)"
               />
             </div>
@@ -172,10 +172,10 @@ const BranchForm = ({
                       currentDropdown === "city" ? null : "city"
                     )
                   }
-                  className="w-full flex items-center justify-between border-2 border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-600 text-black dark:text-white rounded-lg sm:rounded-xl px-3 py-2.5 sm:py-3 outline-none focus:ring-2 focus:ring-[#E41E26] focus:border-[#E41E26] transition-all duration-200 text-sm sm:text-base"
+                  className="w-full flex items-center justify-between border-2 border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-600 text-black dark:text-white rounded-lg sm:rounded-xl px-3 py-2.5 sm:py-3 outline-none focus:ring-2 focus:ring-[#FCA31D] focus:border-[#FCA31D] transition-all duration-200 text-sm sm:text-base"
                 >
                   <span className="flex items-center gap-2">
-                    <FaCity className="text-[#E41E26]" />
+                    <FaCity className="text-[#FCA31D]" />
                     {formData.cityId
                       ? cities.find((c) => c.id === formData.cityId)?.name
                       : "اختر المدينة"}
@@ -186,7 +186,7 @@ const BranchForm = ({
                     }}
                     transition={{ duration: 0.3 }}
                   >
-                    <FaChevronDown className="text-[#E41E26]" />
+                    <FaChevronDown className="text-[#FCA31D]" />
                   </motion.div>
                 </button>
 
@@ -226,10 +226,10 @@ const BranchForm = ({
                       currentDropdown === "manager" ? null : "manager"
                     )
                   }
-                  className="w-full flex items-center justify-between border-2 border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-600 text-black dark:text-white rounded-lg sm:rounded-xl px-3 py-2.5 sm:py-3 outline-none focus:ring-2 focus:ring-[#E41E26] focus:border-[#E41E26] transition-all duration-200 text-sm sm:text-base"
+                  className="w-full flex items-center justify-between border-2 border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-600 text-black dark:text-white rounded-lg sm:rounded-xl px-3 py-2.5 sm:py-3 outline-none focus:ring-2 focus:ring-[#FCA31D] focus:border-[#FCA31D] transition-all duration-200 text-sm sm:text-base"
                 >
                   <span className="flex items-center gap-2">
-                    <FaUser className="text-[#E41E26]" />
+                    <FaUser className="text-[#FCA31D]" />
                     {formData.managerId
                       ? managers.find((m) => m.id === formData.managerId)
                           ?.firstName +
@@ -244,7 +244,7 @@ const BranchForm = ({
                     }}
                     transition={{ duration: 0.3 }}
                   >
-                    <FaChevronDown className="text-[#E41E26]" />
+                    <FaChevronDown className="text-[#FCA31D]" />
                   </motion.div>
                 </button>
 
@@ -289,7 +289,7 @@ const BranchForm = ({
                     currentDropdown === "status" ? null : "status"
                   )
                 }
-                className="w-full flex items-center justify-between border-2 border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-600 text-black dark:text-white rounded-lg sm:rounded-xl px-3 py-2.5 sm:py-3 outline-none focus:ring-2 focus:ring-[#E41E26] focus:border-[#E41E26] transition-all duration-200 text-sm sm:text-base"
+                className="w-full flex items-center justify-between border-2 border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-600 text-black dark:text-white rounded-lg sm:rounded-xl px-3 py-2.5 sm:py-3 outline-none focus:ring-2 focus:ring-[#FCA31D] focus:border-[#FCA31D] transition-all duration-200 text-sm sm:text-base"
               >
                 <span>{formData.status === "Open" ? "مفتوح" : "مغلق"}</span>
                 <motion.div
@@ -298,7 +298,7 @@ const BranchForm = ({
                   }}
                   transition={{ duration: 0.3 }}
                 >
-                  <FaChevronDown className="text-[#E41E26]" />
+                  <FaChevronDown className="text-[#FCA31D]" />
                 </motion.div>
               </button>
 
@@ -333,14 +333,14 @@ const BranchForm = ({
                 وقت الفتح *
               </label>
               <div className="relative group">
-                <FaClock className="absolute right-3 top-1/2 transform -translate-y-1/2 text-[#E41E26] text-sm transition-all duration-300 group-focus-within:scale-110" />
+                <FaClock className="absolute right-3 top-1/2 transform -translate-y-1/2 text-[#FCA31D] text-sm transition-all duration-300 group-focus-within:scale-110" />
                 <input
                   type="time"
                   name="openingTime"
                   value={formData.openingTime}
                   onChange={handleInputChange}
                   required
-                  className="w-full border-2 border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-600 text-black dark:text-white rounded-lg sm:rounded-xl pr-9 pl-3 py-2.5 sm:py-3 outline-none focus:ring-2 focus:ring-[#E41E26] focus:border-[#E41E26] transition-all duration-200 text-sm sm:text-base"
+                  className="w-full border-2 border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-600 text-black dark:text-white rounded-lg sm:rounded-xl pr-9 pl-3 py-2.5 sm:py-3 outline-none focus:ring-2 focus:ring-[#FCA31D] focus:border-[#FCA31D] transition-all duration-200 text-sm sm:text-base"
                 />
               </div>
             </div>
@@ -349,14 +349,14 @@ const BranchForm = ({
                 وقت الإغلاق *
               </label>
               <div className="relative group">
-                <FaClock className="absolute right-3 top-1/2 transform -translate-y-1/2 text-[#E41E26] text-sm transition-all duration-300 group-focus-within:scale-110" />
+                <FaClock className="absolute right-3 top-1/2 transform -translate-y-1/2 text-[#FCA31D] text-sm transition-all duration-300 group-focus-within:scale-110" />
                 <input
                   type="time"
                   name="closingTime"
                   value={formData.closingTime}
                   onChange={handleInputChange}
                   required
-                  className="w-full border-2 border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-600 text-black dark:text-white rounded-lg sm:rounded-xl pr-9 pl-3 py-2.5 sm:py-3 outline-none focus:ring-2 focus:ring-[#E41E26] focus:border-[#E41E26] transition-all duration-200 text-sm sm:text-base"
+                  className="w-full border-2 border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-600 text-black dark:text-white rounded-lg sm:rounded-xl pr-9 pl-3 py-2.5 sm:py-3 outline-none focus:ring-2 focus:ring-[#FCA31D] focus:border-[#FCA31D] transition-all duration-200 text-sm sm:text-base"
                 />
               </div>
             </div>
@@ -376,7 +376,7 @@ const BranchForm = ({
               name="isActive"
               checked={formData.isActive}
               onChange={handleInputChange}
-              className="w-4 h-4 text-[#E41E26] bg-gray-100 border-gray-300 rounded focus:ring-[#E41E26] focus:ring-2"
+              className="w-4 h-4 text-[#FCA31D] bg-gray-100 border-gray-300 rounded focus:ring-[#FCA31D] focus:ring-2"
             />
             <label
               htmlFor="isActive"
@@ -392,7 +392,7 @@ const BranchForm = ({
               whileHover={{ scale: 1.02 }}
               whileTap={{ scale: 0.98 }}
               onClick={onCancel}
-              className="flex-1 py-2.5 sm:py-3 border-2 border-[#E41E26] text-[#E41E26] rounded-lg sm:rounded-xl font-semibold hover:bg-[#E41E26] hover:text-white transition-all duration-300 text-sm sm:text-base"
+              className="flex-1 py-2.5 sm:py-3 border-2 border-[#FCA31D] text-[#FCA31D] rounded-lg sm:rounded-xl font-semibold hover:bg-[#FCA31D] hover:text-white transition-all duration-300 text-sm sm:text-base"
             >
               إلغاء
             </motion.button>
@@ -403,7 +403,7 @@ const BranchForm = ({
               disabled={!isFormValid()}
               className={`flex-1 py-2.5 sm:py-3 rounded-lg sm:rounded-xl font-semibold transition-all duration-300 text-sm sm:text-base flex items-center justify-center gap-1 sm:gap-2 ${
                 isFormValid()
-                  ? "bg-[#E41E26] text-white hover:bg-[#d11c24] hover:shadow-xl hover:shadow-[#E41E26]/25 border-2 border-[#E41E26]"
+                  ? "bg-[#FCA31D] text-white hover:bg-[#d11c24] hover:shadow-xl hover:shadow-[#FCA31D]/25 border-2 border-[#FCA31D]"
                   : "bg-gray-300 dark:bg-gray-600 text-gray-500 dark:text-gray-400 cursor-not-allowed border-2 border-gray-300 dark:border-gray-600"
               }`}
             >
