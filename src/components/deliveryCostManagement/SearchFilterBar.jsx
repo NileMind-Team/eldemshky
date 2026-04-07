@@ -35,7 +35,7 @@ export default function SearchFilterBar({
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.95 }}
             onClick={handleAddNewArea}
-            className="flex items-center gap-2 bg-[#FCA31D] text-white px-4 sm:px-5 py-3 rounded-xl font-semibold shadow-lg hover:shadow-xl transition-all duration-300 text-sm sm:text-base whitespace-nowrap border border-[#FCA31D] hover:bg-[#d11c24]"
+            className="flex items-center gap-2 bg-[#FCA31D] text-white px-4 sm:px-5 py-3 rounded-xl font-semibold shadow-lg hover:shadow-xl transition-all duration-300 text-sm sm:text-base whitespace-nowrap border border-[#FCA31D] hover:bg-[#ea9800]"
           >
             <span className="hidden sm:inline">إضافة منطقة</span>
             <span className="sm:hidden">إضافة</span>

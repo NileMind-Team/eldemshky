@@ -205,7 +205,7 @@ export default function DeliveryAreaForm({
             disabled={!isFormValid()}
             className={`flex-1 py-2.5 sm:py-3 rounded-lg sm:rounded-xl font-semibold transition-all duration-300 text-sm sm:text-base flex items-center justify-center gap-1 sm:gap-2 border-2 ${
               isFormValid()
-                ? "bg-[#FCA31D] text-white hover:bg-[#d11c24] hover:shadow-lg hover:shadow-[#FCA31D]/25 cursor-pointer border-[#FCA31D]"
+                ? "bg-[#FCA31D] text-white hover:bg-[#ea9800] hover:shadow-lg hover:shadow-[#FCA31D]/25 cursor-pointer border-[#FCA31D]"
                 : "bg-gray-300 text-gray-500 cursor-not-allowed border-gray-300"
             }`}
           >

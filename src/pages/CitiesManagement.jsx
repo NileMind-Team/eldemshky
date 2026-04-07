@@ -461,7 +461,7 @@ export default function CitiesManagement() {
                 whileHover={{ scale: 1.05 }}
                 whileTap={{ scale: 0.95 }}
                 onClick={handleAddNewCity}
-                className="flex items-center gap-2 bg-[#FCA31D] text-white px-4 sm:px-5 py-3 rounded-xl font-semibold shadow-lg hover:shadow-xl hover:bg-[#d11c24] transition-all duration-300 text-sm sm:text-base whitespace-nowrap border border-[#FCA31D]"
+                className="flex items-center gap-2 bg-[#FCA31D] text-white px-4 sm:px-5 py-3 rounded-xl font-semibold shadow-lg hover:shadow-xl hover:bg-[#ea9800] transition-all duration-300 text-sm sm:text-base whitespace-nowrap border border-[#FCA31D]"
               >
                 <FaPlus className="text-sm" />
                 <span className="hidden sm:inline">إضافة مدينة</span>
@@ -544,7 +544,7 @@ export default function CitiesManagement() {
                         whileHover={{ scale: 1.05 }}
                         whileTap={{ scale: 0.95 }}
                         onClick={handleAddNewCity}
-                        className="flex items-center gap-2 bg-[#FCA31D] text-white px-4 sm:px-6 py-2.5 sm:py-3 rounded-lg sm:rounded-xl font-semibold shadow-lg hover:shadow-xl hover:bg-[#d11c24] transition-all duration-300 text-sm sm:text-base mx-auto border border-[#FCA31D]"
+                        className="flex items-center gap-2 bg-[#FCA31D] text-white px-4 sm:px-6 py-2.5 sm:py-3 rounded-lg sm:rounded-xl font-semibold shadow-lg hover:shadow-xl hover:bg-[#ea9800] transition-all duration-300 text-sm sm:text-base mx-auto border border-[#FCA31D]"
                       >
                         <FaPlus className="text-xs sm:text-sm" />
                         <span>أضف أول مدينة</span>
@@ -617,7 +617,7 @@ export default function CitiesManagement() {
                           disabled={!isFormValid()}
                           className={`flex-1 py-2.5 sm:py-3 rounded-lg sm:rounded-xl font-semibold transition-all duration-300 text-sm sm:text-base flex items-center justify-center gap-1 sm:gap-2 ${
                             isFormValid()
-                              ? "bg-[#FCA31D] text-white hover:bg-[#d11c24] hover:shadow-xl cursor-pointer border border-[#FCA31D]"
+                              ? "bg-[#FCA31D] text-white hover:bg-[#ea9800] hover:shadow-xl cursor-pointer border border-[#FCA31D]"
                               : "bg-gray-300 text-gray-500 cursor-not-allowed border border-gray-300"
                           }`}
                         >

@@ -557,7 +557,7 @@ export default function Profile() {
                 )}
 
                 {isEditingProfile && activeTab === "profile" && (
-                  <label className="absolute bottom-1 left-1 sm:bottom-2 sm:left-2 bg-[#FCA31D] hover:bg-[#d11c24] text-white p-2 sm:p-3 rounded-full shadow-2xl cursor-pointer transition-all duration-300 hover:scale-110 group-hover:scale-110 border border-white">
+                  <label className="absolute bottom-1 left-1 sm:bottom-2 sm:left-2 bg-[#FCA31D] hover:bg-[#ea9800] text-white p-2 sm:p-3 rounded-full shadow-2xl cursor-pointer transition-all duration-300 hover:scale-110 group-hover:scale-110 border border-white">
                     <input
                       type="file"
                       className="hidden"
@@ -604,7 +604,7 @@ export default function Profile() {
                     whileHover={{ scale: 1.05 }}
                     whileTap={{ scale: 0.95 }}
                     onClick={() => setIsEditingProfile(true)}
-                    className="flex items-center gap-2 bg-[#FCA31D] text-white px-4 py-2 sm:px-6 sm:py-3 rounded-xl font-semibold shadow-lg hover:shadow-xl hover:bg-[#d11c24] transition-all duration-300 text-sm sm:text-base border border-[#FCA31D]"
+                    className="flex items-center gap-2 bg-[#FCA31D] text-white px-4 py-2 sm:px-6 sm:py-3 rounded-xl font-semibold shadow-lg hover:shadow-xl hover:bg-[#ea9800] transition-all duration-300 text-sm sm:text-base border border-[#FCA31D]"
                   >
                     <FaEdit className="flex-shrink-0" />
                     <span className="hidden sm:inline">تعديل الملف الشخصي</span>
@@ -619,7 +619,7 @@ export default function Profile() {
                       disabled={!hasChanges}
                       className={`flex items-center gap-2 px-4 py-2 sm:px-6 sm:py-3 rounded-xl font-semibold shadow-lg transition-all duration-300 text-sm sm:text-base border ${
                         hasChanges
-                          ? "bg-[#FCA31D] text-white hover:shadow-xl hover:bg-[#d11c24] border-[#FCA31D]"
+                          ? "bg-[#FCA31D] text-white hover:shadow-xl hover:bg-[#ea9800] border-[#FCA31D]"
                           : "bg-gray-300 text-gray-500 cursor-not-allowed border-gray-300 dark:bg-gray-600 dark:text-gray-400 dark:border-gray-600"
                       }`}
                     >
@@ -969,7 +969,7 @@ export default function Profile() {
                         }
                         className={`w-full font-semibold py-3 sm:py-3.5 rounded-xl transition-all duration-300 text-base sm:text-lg border ${
                           allPasswordValid && passwordData.oldPassword
-                            ? "bg-[#FCA31D] text-white hover:bg-[#d11c24] hover:shadow-xl border-[#FCA31D]"
+                            ? "bg-[#FCA31D] text-white hover:bg-[#ea9800] hover:shadow-xl border-[#FCA31D]"
                             : "bg-gray-300 text-gray-500 cursor-not-allowed border-gray-300 dark:bg-gray-600 dark:text-gray-400 dark:border-gray-600"
                         }`}
                       >

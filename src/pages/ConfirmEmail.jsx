@@ -286,7 +286,7 @@ export default function ConfirmEmail() {
                     whileHover={{ scale: 1.05 }}
                     whileTap={{ scale: 0.95 }}
                     onClick={() => navigate("/login")}
-                    className="mt-4 bg-[#FCA31D] text-white px-8 py-3 rounded-xl font-semibold hover:shadow-xl hover:shadow-[#FCA31D]/25 transition-all duration-300 hover:bg-[#d11c24] border border-[#FCA31D]"
+                    className="mt-4 bg-[#FCA31D] text-white px-8 py-3 rounded-xl font-semibold hover:shadow-xl hover:shadow-[#FCA31D]/25 transition-all duration-300 hover:bg-[#ea9800] border border-[#FCA31D]"
                   >
                     العودة لتسجيل الدخول
                   </motion.button>
@@ -297,7 +297,7 @@ export default function ConfirmEmail() {
                     whileHover={{ scale: 1.05 }}
                     whileTap={{ scale: 0.95 }}
                     onClick={() => navigate("/register")}
-                    className="mt-4 bg-[#FCA31D] text-white px-8 py-3 rounded-xl font-semibold hover:shadow-xl hover:shadow-[#FCA31D]/25 transition-all duration-300 hover:bg-[#d11c24] border border-[#FCA31D]"
+                    className="mt-4 bg-[#FCA31D] text-white px-8 py-3 rounded-xl font-semibold hover:shadow-xl hover:shadow-[#FCA31D]/25 transition-all duration-300 hover:bg-[#ea9800] border border-[#FCA31D]"
                   >
                     المحاولة مرة أخرى
                   </motion.button>

@@ -36,8 +36,8 @@ export default function AuthLayout({
     >
       {/* Background decorative elements */}
       <div className="absolute inset-0 overflow-hidden">
-        <div className="absolute -left-20 -top-20 w-80 h-80 bg-gradient-to-r from-[#FCA31D]/10 to-[#d11c24]/10 dark:from-[#FCA31D]/20 dark:to-[#d11c24]/20 rounded-full blur-3xl"></div>
-        <div className="absolute -right-20 -bottom-20 w-80 h-80 bg-gradient-to-r from-[#d11c24]/10 to-[#FCA31D]/10 dark:from-[#d11c24]/20 dark:to-[#FCA31D]/20 rounded-full blur-3xl"></div>
+        <div className="absolute -left-20 -top-20 w-80 h-80 bg-gradient-to-r from-[#FCA31D]/10 to-[#ea9800]/10 dark:from-[#FCA31D]/20 dark:to-[#ea9800]/20 rounded-full blur-3xl"></div>
+        <div className="absolute -right-20 -bottom-20 w-80 h-80 bg-gradient-to-r from-[#ea9800]/10 to-[#FCA31D]/10 dark:from-[#ea9800]/20 dark:to-[#FCA31D]/20 rounded-full blur-3xl"></div>
       </div>
 
       {!showWelcome && !isProcessingGoogle && (

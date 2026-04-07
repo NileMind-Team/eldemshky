@@ -1076,7 +1076,7 @@ const ProductDetails = () => {
           </h2>
           <button
             onClick={() => navigate("/")}
-            className="bg-[#FCA31D] text-white px-6 py-3 rounded-xl font-semibold hover:shadow-lg transition-all border border-[#FCA31D] hover:bg-[#d11c24]"
+            className="bg-[#FCA31D] text-white px-6 py-3 rounded-xl font-semibold hover:shadow-lg transition-all border border-[#FCA31D] hover:bg-[#ea9800]"
           >
             العودة للرئيسية
           </button>
@@ -1160,7 +1160,7 @@ const ProductDetails = () => {
                 </button>
                 <button
                   onClick={handleSaveOption}
-                  className="flex-1 py-3 bg-[#FCA31D] text-white rounded-lg font-semibold hover:shadow-lg transition-all flex items-center justify-center gap-2 border border-[#FCA31D] hover:bg-[#d11c24]"
+                  className="flex-1 py-3 bg-[#FCA31D] text-white rounded-lg font-semibold hover:shadow-lg transition-all flex items-center justify-center gap-2 border border-[#FCA31D] hover:bg-[#ea9800]"
                 >
                   <FaSave />
                   {editingOption ? "تحديث" : "حفظ"}
@@ -1462,7 +1462,7 @@ const ProductDetails = () => {
                       !isAddingNewAddonType &&
                       newAddonOptions.length > 0) ||
                     (isAddingNewAddonType && addonTypeForm.name.trim())
-                      ? "bg-[#FCA31D] text-white hover:shadow-lg transition-all border-[#FCA31D] hover:bg-[#d11c24]"
+                      ? "bg-[#FCA31D] text-white hover:shadow-lg transition-all border-[#FCA31D] hover:bg-[#ea9800]"
                       : "bg-gray-300 dark:bg-gray-600 text-gray-500 dark:text-gray-400 cursor-not-allowed border-gray-400"
                   }`}
                 >
@@ -1547,7 +1547,7 @@ const ProductDetails = () => {
                 </button>
                 <button
                   onClick={handleSaveNotes}
-                  className="flex-1 py-3 bg-[#FCA31D] text-white rounded-lg font-semibold hover:shadow-lg transition-all flex items-center justify-center gap-2 border border-[#FCA31D] hover:bg-[#d11c24]"
+                  className="flex-1 py-3 bg-[#FCA31D] text-white rounded-lg font-semibold hover:shadow-lg transition-all flex items-center justify-center gap-2 border border-[#FCA31D] hover:bg-[#ea9800]"
                 >
                   <FaCheck className="text-sm" />
                   حفظ

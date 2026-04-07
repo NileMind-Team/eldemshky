@@ -530,7 +530,7 @@ const Favorites = () => {
                     whileHover={{ scale: 1.05, y: -2 }}
                     whileTap={{ scale: 0.95 }}
                     onClick={handleContinueShopping}
-                    className="bg-[#FCA31D] text-white px-8 py-4 rounded-2xl font-bold hover:shadow-2xl hover:bg-[#d11c24] transition-all duration-300 flex items-center gap-3 mx-auto text-lg border border-[#FCA31D]"
+                    className="bg-[#FCA31D] text-white px-8 py-4 rounded-2xl font-bold hover:shadow-2xl hover:bg-[#ea9800] transition-all duration-300 flex items-center gap-3 mx-auto text-lg border border-[#FCA31D]"
                   >
                     <FaHome />
                     ابدأ التسوق الآن

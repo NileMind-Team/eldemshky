@@ -276,7 +276,7 @@ export default function ResetPassword() {
                     whileHover={{ scale: 1.05 }}
                     whileTap={{ scale: 0.95 }}
                     onClick={() => navigate("/login")}
-                    className="mt-4 bg-[#FCA31D] text-white px-8 py-3 rounded-xl font-semibold hover:shadow-xl hover:shadow-[#FCA31D]/25 transition-all duration-300 hover:bg-[#d11c24] border border-[#FCA31D]"
+                    className="mt-4 bg-[#FCA31D] text-white px-8 py-3 rounded-xl font-semibold hover:shadow-xl hover:shadow-[#FCA31D]/25 transition-all duration-300 hover:bg-[#ea9800] border border-[#FCA31D]"
                   >
                     العودة لتسجيل الدخول
                   </motion.button>
@@ -381,7 +381,7 @@ export default function ResetPassword() {
                     disabled={!isFormValid || loading}
                     className={`w-full font-semibold py-4 rounded-xl transition-all duration-300 text-lg relative overflow-hidden ${
                       isFormValid
-                        ? "bg-[#FCA31D] text-white hover:shadow-xl hover:shadow-[#FCA31D]/25 hover:bg-[#d11c24] border border-[#FCA31D]"
+                        ? "bg-[#FCA31D] text-white hover:shadow-xl hover:shadow-[#FCA31D]/25 hover:bg-[#ea9800] border border-[#FCA31D]"
                         : "bg-gray-300 dark:bg-gray-600 text-gray-500 dark:text-gray-400 cursor-not-allowed"
                     }`}
                   >

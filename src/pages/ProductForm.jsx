@@ -2660,7 +2660,7 @@ const ProductForm = () => {
                                     whileHover={{ scale: 1.02, y: -2 }}
                                     whileTap={{ scale: 0.98 }}
                                     onClick={handleSaveOptionType}
-                                    className="bg-[#FCA31D] text-white px-4 sm:px-6 py-2 sm:py-3 rounded-xl font-bold hover:shadow-lg transition-all flex items-center gap-2 text-sm sm:text-base shadow-lg border border-[#FCA31D] hover:bg-[#d11c24]"
+                                    className="bg-[#FCA31D] text-white px-4 sm:px-6 py-2 sm:py-3 rounded-xl font-bold hover:shadow-lg transition-all flex items-center gap-2 text-sm sm:text-base shadow-lg border border-[#FCA31D] hover:bg-[#ea9800]"
                                   >
                                     <FaSave />
                                     حفظ التغييرات

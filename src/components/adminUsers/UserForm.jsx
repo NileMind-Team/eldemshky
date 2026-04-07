@@ -196,7 +196,7 @@ export default function UserForm({
               whileHover={{ scale: 1.02 }}
               whileTap={{ scale: 0.98 }}
               onClick={resetForm}
-              className="flex-1 py-2.5 sm:py-3 border-2 border-[#FCA31D] text-[#FCA31D] rounded-lg sm:rounded-xl font-semibold hover:bg-[#FCA31D] hover:text-white transition-all duration-300 text-sm sm:text-base hover:border-[#d11c24]"
+              className="flex-1 py-2.5 sm:py-3 border-2 border-[#FCA31D] text-[#FCA31D] rounded-lg sm:rounded-xl font-semibold hover:bg-[#FCA31D] hover:text-white transition-all duration-300 text-sm sm:text-base hover:border-[#ea9800]"
             >
               إلغاء
             </motion.button>
@@ -207,7 +207,7 @@ export default function UserForm({
               disabled={!isFormValid()}
               className={`flex-1 py-2.5 sm:py-3 rounded-lg sm:rounded-xl font-semibold transition-all duration-300 text-sm sm:text-base flex items-center justify-center gap-1 sm:gap-2 border ${
                 isFormValid()
-                  ? "bg-[#FCA31D] text-white hover:bg-[#d11c24] hover:shadow-xl hover:shadow-[#FCA31D]/25 border-[#FCA31D]"
+                  ? "bg-[#FCA31D] text-white hover:bg-[#ea9800] hover:shadow-xl hover:shadow-[#FCA31D]/25 border-[#FCA31D]"
                   : "bg-gray-300 text-gray-500 cursor-not-allowed border-gray-400"
               }`}
             >

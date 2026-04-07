@@ -216,7 +216,7 @@ const PhoneNumbersSection = ({ phoneNumbers, setPhoneNumbers }) => {
             disabled={!phoneNumber.phone.trim()}
             className={`py-2 rounded-lg font-semibold transition-all duration-300 text-sm flex items-center justify-center gap-2 border-2 ${
               phoneNumber.phone.trim()
-                ? "bg-[#FCA31D] text-white hover:bg-[#d11c24] border-[#FCA31D]"
+                ? "bg-[#FCA31D] text-white hover:bg-[#ea9800] border-[#FCA31D]"
                 : "bg-gray-300 dark:bg-gray-500 text-gray-500 dark:text-gray-400 cursor-not-allowed border-gray-300 dark:border-gray-500"
             }`}
           >

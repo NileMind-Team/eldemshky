@@ -24,7 +24,7 @@ export default function EmptyState({ searchTerm, handleAddNewUser }) {
           whileHover={{ scale: 1.05 }}
           whileTap={{ scale: 0.95 }}
           onClick={handleAddNewUser}
-          className="flex items-center gap-2 bg-[#FCA31D] text-white px-4 sm:px-6 py-2.5 sm:py-3 rounded-lg sm:rounded-xl font-semibold shadow-lg hover:shadow-xl hover:bg-[#d11c24] transition-all duration-300 text-sm sm:text-base mx-auto border border-[#FCA31D]"
+          className="flex items-center gap-2 bg-[#FCA31D] text-white px-4 sm:px-6 py-2.5 sm:py-3 rounded-lg sm:rounded-xl font-semibold shadow-lg hover:shadow-xl hover:bg-[#ea9800] transition-all duration-300 text-sm sm:text-base mx-auto border border-[#FCA31D]"
         >
           <FaPlus className="text-xs sm:text-sm" />
           <span>أضف أول مستخدم</span>

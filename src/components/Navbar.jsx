@@ -433,7 +433,7 @@ const Navbar = ({ darkMode, toggleDarkMode }) => {
                 whileHover={{ scale: 1.05 }}
                 onClick={() => setIsDropdownOpen(!isDropdownOpen)}
               >
-                <div className="flex items-center gap-2 bg-[#FCA31D] px-4 sm:px-6 py-2.5 rounded-xl text-white font-semibold shadow-lg hover:shadow-xl hover:bg-[#d11c24] transition-all duration-300 border border-[#FCA31D]">
+                <div className="flex items-center gap-2 bg-[#FCA31D] px-4 sm:px-6 py-2.5 rounded-xl text-white font-semibold shadow-lg hover:shadow-xl hover:bg-[#ea9800] transition-all duration-300 border border-[#FCA31D]">
                   <span>ابدأ الآن</span>
                   <motion.div
                     animate={{ rotate: isDropdownOpen ? 180 : 0 }}

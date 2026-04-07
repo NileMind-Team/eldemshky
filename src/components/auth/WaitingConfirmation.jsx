@@ -38,7 +38,7 @@ export default function WaitingConfirmation({
         className={`w-full font-semibold py-3.5 rounded-xl transition-all duration-300 text-lg relative overflow-hidden border ${
           resendDisabled
             ? "bg-gray-300 dark:bg-gray-600 text-gray-500 dark:text-gray-400 cursor-not-allowed border-gray-300"
-            : "bg-[#FCA31D] text-white hover:shadow-xl hover:shadow-[#FCA31D]/25 border-[#FCA31D] hover:bg-[#d11c24]"
+            : "bg-[#FCA31D] text-white hover:shadow-xl hover:shadow-[#FCA31D]/25 border-[#FCA31D] hover:bg-[#ea9800]"
         }`}
       >
         {resendDisabled
@@ -51,7 +51,7 @@ export default function WaitingConfirmation({
 
       <button
         onClick={onBackToLogin}
-        className="text-[#FCA31D] hover:text-[#d11c24] underline font-medium transition-colors duration-200 text-sm"
+        className="text-[#FCA31D] hover:text-[#ea9800] underline font-medium transition-colors duration-200 text-sm"
       >
         العودة إلى تسجيل الدخول
       </button>

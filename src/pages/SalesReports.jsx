@@ -1804,7 +1804,7 @@ ${
                       disabled={!startDate || !endDate}
                       className={`flex-1 px-4 py-2.5 rounded-lg font-semibold hover:shadow-lg transition-all duration-300 flex items-center justify-center gap-2 ${
                         startDate && endDate
-                          ? "bg-[#FCA31D] text-white cursor-pointer hover:bg-[#d11c24] border border-[#FCA31D]"
+                          ? "bg-[#FCA31D] text-white cursor-pointer hover:bg-[#ea9800] border border-[#FCA31D]"
                           : "bg-gray-300 dark:bg-gray-600 text-gray-500 dark:text-gray-400 cursor-not-allowed"
                       }`}
                     >
@@ -2090,7 +2090,7 @@ ${
                                     handleViewOrderDetails(order.id)
                                   }
                                   disabled={loadingDetails}
-                                  className="flex items-center justify-center gap-2 px-4 py-2 bg-[#FCA31D] text-white rounded-lg text-sm font-medium hover:shadow-lg transition-all duration-300 mx-auto hover:bg-[#d11c24] border border-[#FCA31D]"
+                                  className="flex items-center justify-center gap-2 px-4 py-2 bg-[#FCA31D] text-white rounded-lg text-sm font-medium hover:shadow-lg transition-all duration-300 mx-auto hover:bg-[#ea9800] border border-[#FCA31D]"
                                 >
                                   {loadingDetails &&
                                   selectedOrder?.id === order.id ? (

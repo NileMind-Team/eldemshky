@@ -403,7 +403,7 @@ const BranchForm = ({
               disabled={!isFormValid()}
               className={`flex-1 py-2.5 sm:py-3 rounded-lg sm:rounded-xl font-semibold transition-all duration-300 text-sm sm:text-base flex items-center justify-center gap-1 sm:gap-2 ${
                 isFormValid()
-                  ? "bg-[#FCA31D] text-white hover:bg-[#d11c24] hover:shadow-xl hover:shadow-[#FCA31D]/25 border-2 border-[#FCA31D]"
+                  ? "bg-[#FCA31D] text-white hover:bg-[#ea9800] hover:shadow-xl hover:shadow-[#FCA31D]/25 border-2 border-[#FCA31D]"
                   : "bg-gray-300 dark:bg-gray-600 text-gray-500 dark:text-gray-400 cursor-not-allowed border-2 border-gray-300 dark:border-gray-600"
               }`}
             >
